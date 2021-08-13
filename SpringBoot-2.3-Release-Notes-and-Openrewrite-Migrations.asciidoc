@@ -480,13 +480,17 @@ It can be used to detect when an application has been deployed as a war to a Ser
 
 
 == Deprecations in Spring Boot 2.3
+=== Migrations included in `org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3`
+==== Recipe `org.openrewrite.java.spring.boot2.SpringBootProperties_2_3`
+- The `spring.http.*` properties have been moved to `server.servlet.encoding.*`, `spring.mvc.*` and `spring.codec.*`, see https://github.com/spring-projects/spring-boot/issues/18827[#18827]. ✅
 
-- ✅  The `spring.http.*` properties have been moved to `server.servlet.encoding.*`, `spring.mvc.*` and `spring.codec.*`, see https://github.com/spring-projects/spring-boot/issues/18827[#18827].
-- 🔴 `SpringApplication#refresh(ApplicationContext)` has been deprecated in favour of `SpringApplication#refresh(ConfigurableApplicationContext)`.
-- ✅  The `ON_TRACE_PARAM` used with the `server.error.include-stacktrace` property has been renamed to `ON_PARAM`.
-- ✅  `org.springframework.boot.autoconfigure.elasticsearch.rest.RestClientBuilderCustomizer` has been deprecated in favor of `org.springframework.boot.autoconfigure.elasticsearch.RestClientBuilderCustomizer`
+==== Recipe `org.openrewrite.java.spring.boot2.MigrateErrorPropertiesIncludeStackTraceConstants`
+- The `ON_TRACE_PARAM` used with the `server.error.include-stacktrace` property has been renamed to `ON_PARAM`. ✅
 
-== Legend
-- ✅ = Migrated.
-- 🟨 = Partial support.
-- 🔴 = Not currently supported
+==== Recipe `org.openrewrite.java.spring.boot2.MigrateRestClientBuilderCustomizerPackageName`
+- `org.springframework.boot.autoconfigure.elasticsearch.rest.RestClientBuilderCustomizer` has been deprecated in favor of `org.springframework.boot.autoconfigure.elasticsearch.RestClientBuilderCustomizer` ✅
+
+==== Not implemented
+- `SpringApplication#refresh(ApplicationContext)` has been deprecated in favour of `SpringApplication#refresh(ConfigurableApplicationContext)`. 🔴
+
+==== Recipe https://github.com/openrewrite/rewrite-spring/wiki/SpringBoot-2.2-Release-Notes-and-Openrewrite-Migrations#recipes-included-in-orgopenrewritejavaspringboot2upgradespringboot_2_2[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2`]
