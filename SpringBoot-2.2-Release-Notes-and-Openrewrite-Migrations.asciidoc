@@ -533,23 +533,16 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 == Deprecations in Spring Boot 2.2
 === Migrations included in `org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2`
-==== Recipe `org.openrewrite.java.spring.boot2.SpringBootProperties_2_2`
-- The `logging.file` property has been renamed to `logging.file.name`. ✅
-- The `logging.path` property has been renamed to `logging.file.path`. ✅
-- The `server.connection-timeout` property has been deprecated in favor of server-specific properties since their behaviors are not strictly the same. ✅
-- The `server.use-forward-headers` property has been deprecated in favor of `server.forward-headers-strategy`; previously `server.use-forward-headers=true` would use the web server native support. You can now achieve the same with `server.forward-headers-strategy=native`. Because each server has a specific behavior, we now offer an alternative which relies on Spring's `ForwardedHeaderFilter`: `server.forward-headers-strategy=framework`. Developers should use the option that fits best their use case. ✅
-- The `agent` property of the Maven plugin has been renamed to `agents`. ✅
-
-==== Recipe `org.openrewrite.java.spring.boot2.MigrateAbstractHealthIndicatorToPingHealthIndicator`
-- `ApplicationHealthIndicator` in favour of `PingHealthIndicator` that is always contributed. ✅
-
-==== Recipe `org.openrewrite.java.spring.boot2.MigrateWebTestClientBuilderCustomizerPackageName`
-- `WebTestClientBuilderCustomizer` has been relocated to `org.springframework.boot.test.web.reactive.server`. ✅
-
-==== Not implemented
-- `ReactiveWebServerApplicationContext#getWebServerFactory`. 🔴
-- Joda time support is deprecated in favour of `java.time`. 🔴
-- `ConfigurationBeanFactoryMetadata` in favour of `ConfigurationPropertiesBean`. 🔴
-- `ConfigurationPropertiesBindingPostProcessor` constructors in favor of `@EnableConfigurationProperties` or the `register` method. 🔴
-- `ConfigurationPropertiesBindingPostProcessor.VALIDATOR_BEAN_NAME` has moved to `EnableConfigurationProperties.VALIDATOR_BEAN_NAME`. 🔴
-- `ConfigurationPropertiesBindingPostProcessorRegistrar` in favor of `@EnableConfigurationProperties`. 🔴
+* The `logging.file` property has been renamed to `logging.file.name`. ✅
+* The `logging.path` property has been renamed to `logging.file.path`. ✅
+* The `server.connection-timeout` property has been deprecated in favor of server-specific properties since their behaviors are not strictly the same. ✅
+* The `server.use-forward-headers` property has been deprecated in favor of `server.forward-headers-strategy`; previously `server.use-forward-headers=true` would use the web server native support. You can now achieve the same with `server.forward-headers-strategy=native`. Because each server has a specific behavior, we now offer an alternative which relies on Spring's `ForwardedHeaderFilter`: `server.forward-headers-strategy=framework`. Developers should use the option that fits best their use case. ✅
+* The `agent` property of the Maven plugin has been renamed to `agents`. ✅
+* `ApplicationHealthIndicator` in favour of `PingHealthIndicator` that is always contributed. ✅
+* `WebTestClientBuilderCustomizer` has been relocated to `org.springframework.boot.test.web.reactive.server`. ✅
+* `ReactiveWebServerApplicationContext#getWebServerFactory`. 🔴
+* Joda time support is deprecated in favour of `java.time`. 🔴
+* `ConfigurationBeanFactoryMetadata` in favour of `ConfigurationPropertiesBean`. 🔴
+* `ConfigurationPropertiesBindingPostProcessor` constructors in favor of `@EnableConfigurationProperties` or the `register` method. 🔴
+* `ConfigurationPropertiesBindingPostProcessor.VALIDATOR_BEAN_NAME` has moved to `EnableConfigurationProperties.VALIDATOR_BEAN_NAME`. 🔴
+* `ConfigurationPropertiesBindingPostProcessorRegistrar` in favor of `@EnableConfigurationProperties`. 🔴
