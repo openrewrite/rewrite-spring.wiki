@@ -357,7 +357,9 @@ Numerous third-party dependencies have also been updated, some of the more notew
 
 == Notable Deprecations in Spring Boot 2.5
 The following notable deprecations have been made in Spring Boot 2.5
+
 ==== Migrations included in org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+
 - `EntityManagerFactoryDependsOnPostProcessor` in `org.springframework.boot.autoconfigure.data.jpa` has been relocated to `org.springframework.boot.autoconfigure.orm.jpa` ✅
 - `ActuatorMediaType` and `ApiVersion` in `org.springframework.boot.actuate.endpoint.http` in favor of equivalents in `org.springframework.boot.actuate.endpoint` 🔴
 - Support for beans that implement jOOQ's `*Provider` callback interfaces or `Settings` has been deprecated.
