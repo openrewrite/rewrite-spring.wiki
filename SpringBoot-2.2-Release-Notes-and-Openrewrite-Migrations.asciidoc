@@ -532,7 +532,7 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 
 
 == Deprecations in Spring Boot 2.2
-=== Recipes implemented in `org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2`
+=== Recipes included in `org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2`
 ==== Recipe `org.openrewrite.java.spring.boot2.SpringBootProperties_2_2`
 - The `logging.file` property has been renamed to `logging.file.name`. ✅
 - The `logging.path` property has been renamed to `logging.file.path`. ✅
