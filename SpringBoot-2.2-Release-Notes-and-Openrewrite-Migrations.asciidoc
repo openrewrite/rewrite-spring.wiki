@@ -13,7 +13,7 @@
 Classes, methods and properties that were deprecated in Spring Boot 2.1 have been removed in this release.
 Please ensure that you aren't calling deprecated methods before upgrading.
 
-
+=== Deprecations from Spring Boot 2.2 and Migrations by <<Openrewrite>>
 
 === Spring Framework 5.2
 This release upgrades to Spring Framework 5.2.
@@ -533,8 +533,8 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - Dependency management for Awaitility has been added.
 
 
-
-== Deprecations in Spring Boot 2.2
+[#Openrewrite]
+== Deprecations in Spring Boot 2.2 and Migrations by Openrewrite
 
 - ✅  The `logging.file` property has been renamed to `logging.file.name`.
 - ✅  The `logging.path` property has been renamed to `logging.file.path`.
