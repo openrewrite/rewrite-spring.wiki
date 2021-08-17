@@ -6,12 +6,14 @@ The OpenRewrite project is a semantic code search and transformation ecosystem f
 
 == Recipes
 === Spring Boot 2 Migrations
-* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.0-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0`]
-* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.1-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1`]
-* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.2-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2`]
-* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.3-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3`]
-* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.4-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4`]
+
 * https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.5-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5`]
+* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.4-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4`]
+* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.3-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3`]
+* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.2-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2`]
+* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.1-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1`]
+
+* https://github.com/openrewrite/rewrite-spring/wiki/Spring-Boot-2.0-release-notes-and-OpenRerewrite-migrations[`org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0`]
 
 == More Info
 * https://docs.openrewrite.org/[Openrewrite docs]
