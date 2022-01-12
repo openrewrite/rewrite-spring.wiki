@@ -80,9 +80,9 @@ To restore Spring Integration's default of 10 threads, use the `spring.task.sche
 
 
 
-=== Default Expression Language (EL) Implementation
+=== Default Expression Language (EL) Implementation ✅
 The EL implementation that is included in Spring Boot's web and validation starters has changed. Tomcat's implementation (`org.apache.tomcat.embed.tomcat-embed-el`) is now used in place of the reference implementation from Glassfish (`org.glassfish:jakrta.el`).
-
+--> Nothing to do here
 
 
 === Messages in the Default Error View
