@@ -19,14 +19,13 @@
 
 ====
 
-=== SQL Script DataSource Initialization
+=== https://github.com/openrewrite/rewrite-spring/issues/127[SQL Script DataSource Initialization]
 The underlying method used to support `schema.sql` and `data.sql` scripts has been redesigned in Spring Boot 2.5.
 `+++spring.datasource.*+++` properties related to `DataSource` initialization have been deprecated in favor of new `+++spring.sql.init.*+++` properties.
 These properties can also be used to initialize an SQL database accessed via R2DBC.
 
 
-
-==== `schema.sql` and `data.sql` Files
+==== https://github.com/openrewrite/rewrite-spring/issues/128[`schema.sql` and `data.sql` Files]
 With Spring Boot 2.5.1 and above, the new SQL initialization properties support detection of embedded datasources for JDBC and R2DBC.
 By default, SQL database initialization is only performed when using an embedded in-memory database.
 To always initialize a SQL database, irrespective of its type, set `spring.sql.init.mode` to `always`.
@@ -34,14 +33,14 @@ Similarly, to disable initialization, set `spring.sql.init.mode` to `never`.
 
 
 
-==== Separate Credentials
+==== https://github.com/openrewrite/rewrite-spring/issues/129[Separate Credentials]
 The new script-based SQL database initialization does not support using separate credentials for schema (DDL) and data (DML) changes.
 This reduces complexity and aligns its capabilities with Flyway and Liquibase.
 If you require separate credentials for schema and data initialization, define your own `org.springframework.jdbc.datasource.init.DataSourceInitializer` beans.
 
 
 
-==== Hibernate and data.sql
+==== https://github.com/openrewrite/rewrite-spring/issues/130[Hibernate and data.sql]
 By default, `data.sql` scripts are now run before Hibernate is initialized.
 This aligns the behavior of basic script-based initialization with that of Flyway and Liquibase.
 If you want to use `data.sql` to populate a schema created by Hibernate, set `spring.jpa.defer-datasource-initialization` to `true`.
@@ -49,24 +48,24 @@ While mixing database initialization technologies is not recommended, this will 
 
 
 
-==== Initialization ordering
+==== https://github.com/openrewrite/rewrite-spring/issues/120[Initialization ordering] ✅
 Beans of {docs}/howto.html#howto.data-initialization.dependencies.depends-on-initialization-detection[certain well-known types], such as `JdbcTemplate`, will be ordered so that they are initialized after the database has been initialized.
 If you have a bean that works with the `DataSource` directly, annotate its class or `@Bean` method with `@DependsOnDatabaseInitialization` to ensure that it too is initialized after the database has been initialized.
 
 
 
-=== Flyway and Liquibase JDBC URLs
+=== https://github.com/openrewrite/rewrite-spring/issues/131[Flyway and Liquibase JDBC URLs]
 If you currently define a `spring.flyway.url` or `spring.liquibase.url` you may need to provide additional `username` and `password` properties.
 In earlier versions of Spring Boot, these settings were derived from `spring.datasource` properties but this turned out to be problematic for people that provided their own DataSource beans.
 
 
 
-=== Spring Data Solr
+=== https://github.com/openrewrite/rewrite-spring/issues/136[Spring Data Solr]
 Following its removal from Spring Data in 2021.0.0, auto-configuration for Spring Data Solr has been removed in this release.
 
 
 
-=== Secure Info Endpoint
+=== https://github.com/openrewrite/rewrite-spring/issues/137[Secure Info Endpoint]
 The `/info` actuator endpoint is no longer exposed over the web by default.
 Additionally, if Spring Security is on the classpath and your application doesn't have a custom security configuration, the endpoint requires authenticated access by default.
 
