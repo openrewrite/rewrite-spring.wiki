@@ -73,7 +73,7 @@ Refer to the documentation on https://docs.spring.io/spring-boot/docs/2.5.0/refe
 
 
 
-=== Task Scheduling Harmonization with Spring Integration
+=== https://github.com/openrewrite/rewrite-spring/issues/138[Task Scheduling Harmonization with Spring Integration]
 Spring Integration now reuses an available `TaskScheduler` rather that configuring its own.
 In a typical application setup relying on the auto-configuration, this means that Spring Integration uses the auto-configured task scheduler that has a pool size of 1.
 To restore Spring Integration's default of 10 threads, use the `spring.task.scheduling.pool.size` property.
